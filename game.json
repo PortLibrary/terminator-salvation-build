@@ -1,0 +1,13 @@
+{
+  "repo": "TerminatorSalvationiOS",
+  "revision": "f72a426b0cb8176af1d1de01a29212750c6644c5",
+  "title": "Terminator Salvation",
+  "disc": "1",
+  "media": "2B7F4651",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "a5f005f86399243f7e9f1b617df15ebcb57132c9d68e2e424939d5295492b47e"
+    }
+  ]
+}
